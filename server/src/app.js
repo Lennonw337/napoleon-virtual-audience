@@ -1,3 +1,5 @@
+/** @file Express application: serves the React client and the conversation API. */
+
 const express = require('express');
 const helmet = require('helmet');
 const cors = require('cors');
@@ -10,11 +12,25 @@ const nodePath = require('node:path');
 const voiceDir = nodePath.resolve(__dirname, '../../client/assets/voice');
 const voiceFiles = new Set(fs.existsSync(voiceDir) ? fs.readdirSync(voiceDir).filter(f => f.endsWith('.mp3')) : []);
 // Rendered narration is stored as <dialogue id>-<tone>.mp3, or <id>-locked.mp3 for refusals.
+/**
+ * Finds the recorded narration for a reply.
+ * @param {string} node Dialogue ID.
+ * @param {string} tone Respect tone: low, neutral or high.
+ * @param {boolean} [locked] True when the reply refuses a locked topic.
+ * @returns {?string} Public URL, or null if there is no recording.
+ */
 const audioFor = (node, tone, locked) => {
   const file = node && (locked ? node + '-locked.mp3' : node + '-' + tone + '.mp3');
   return file && voiceFiles.has(file) ? '/assets/voice/' + file : null;
 };
 
+/**
+ * Validates a request body. It must hold exactly one string field, `message` or
+ * `choiceId`, of at most 300 characters.
+ * @param {object} body Parsed JSON body.
+ * @param {boolean} allowEmpty Whether a blank message is accepted.
+ * @returns {?object} The trimmed input, or null if it is invalid.
+ */
 const parseInput = (body, allowEmpty) => {
   const [key, extra] = Object.keys(body ?? {});
   const text = typeof body?.[key] === 'string' ? body[key].trim() : '';
@@ -22,10 +38,21 @@ const parseInput = (body, allowEmpty) => {
   return valid ? { [key]: text } : null;
 };
 
+/**
+ * Builds the Express app without starting it, so tests can use it directly.
+ * @param {object} [options]
+ * @param {object} [options.script] Prototype script; omit to use the full audience engine.
+ * @param {object} [options.store] Session store.
+ * @param {string} [options.origin] Origin allowed by CORS.
+ * @param {number} [options.limit] API requests allowed per minute per client.
+ * @returns {import('express').Express}
+ */
 function createApp({ script, store = createSessionStore(), origin = 'http://localhost:5173', limit = 120 } = {}) {
   const engine = script ? createEngine(script) : require('./audience');
   const app = express();
+  /** Sends a JSON error response. */
   const fail = (res, status, error) => res.status(status).json({ error });
+  /** Builds the session details returned to the client. */
   const describe = ({ id, state }) => ({
     sessionId: id, state, choices: engine.choices(state), chapters: engine.chapters?.(state), timeline: engine.timeline?.(state),
   });
@@ -62,6 +89,7 @@ function createApp({ script, store = createSessionStore(), origin = 'http://loca
     res.json({ ...describe(req.session), history: req.session.history });
   });
 
+  /** Applies one user turn and returns the reply with its effects. */
   app.post('/api/sessions/:id/messages', (req, res) => {
     const input = parseInput(req.body, !script);
     if (!input) return fail(res, 400, 'Send one "message" or "choiceId" string (max 300 characters).');

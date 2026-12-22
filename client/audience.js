@@ -1,9 +1,12 @@
+/** @file Main React interface for the audience with Napoleon. */
+
 import { useAudience } from './useAudience.js';
 import { useVoice } from './useVoice.js';
 import { Explore, chapterName, lockHint, scoreText } from './explore.js';
 
 const h = React.createElement;
 const { useEffect, useRef, useState } = React;
+/** Shows the user's rank, respect score and Napoleon's mood. */
 function Standing({ state }) {
   const score = state?.respect ?? 0;
   return h('section', { className: 'standing', 'aria-label': 'Your standing' },
@@ -17,6 +20,7 @@ function Standing({ state }) {
     state && h('div', { className: 'mood' }, 'Napoleon’s mood', h('b', null, state.mood)));
 }
 
+/** Side panel with the portrait and the user's standing. */
 function Dossier({ state }) {
   return h('aside', { className: 'dossier', 'aria-label': 'Napoleon and your standing' },
     h('div', { className: 'painting' },
@@ -25,6 +29,7 @@ function Dossier({ state }) {
     h(Standing, { state }));
 }
 
+/** Lists a reply's effects: respect, rank, unlocked topics or a locked topic. */
 function TurnEffects({ turn }) {
   const labels = [
     turn.respectChange ? scoreText(turn.respectChange) + ' respect' : null,
@@ -36,6 +41,10 @@ function TurnEffects({ turn }) {
     labels.map(label => h('li', { key: label }, label)));
 }
 
+/**
+ * Conversation log. Scrolls to the newest turn when the history changes.
+ * @param {{history: object[]}} props
+ */
 function Transcript({ history }) {
   const log = useRef(null);
   const latest = useRef(null);
@@ -59,6 +68,17 @@ function Transcript({ history }) {
     }));
 }
 
+/**
+ * Shared dialog for the archive, settings and restart confirmation.
+ * @param {object} props
+ * @param {string} props.modal Open dialog: `explore`, `settings`, `restart` or empty.
+ * @param {Function} props.close
+ * @param {?object} props.session
+ * @param {function(object): void} props.submit
+ * @param {Function} props.restart
+ * @param {object} props.settings Props for Settings.
+ * @param {object} props.explore Props for Explore.
+ */
 function Modal({ modal, close, session, submit, restart, settings, explore }) {
   const dialog = useRef(null);
   useEffect(() => {
@@ -80,10 +100,12 @@ function Modal({ modal, close, session, submit, restart, settings, explore }) {
             h('button', { className: 'primary', type: 'button', onClick: () => { close(); restart(); } }, 'Start again')))));
 }
 
+/** Reads the saved large-text preference; false if storage is unavailable. */
 function loadTextSize() {
   try { return localStorage.getItem('napoleon.large-text') === 'true'; } catch { return false; }
 }
 
+/** Text size and narration controls. */
 function Settings({ largeText, toggleText, voice }) {
   return h('div', { className: 'settings' },
     h('label', null, h('input', { type: 'checkbox', checked: largeText, onChange: toggleText }), 'Use larger conversation text'),
@@ -93,6 +115,7 @@ function Settings({ largeText, toggleText, voice }) {
     voice.voiceError && h('p', { role: 'status' }, voice.voiceError));
 }
 
+/** Root component: connects the session, voice, dialogs and page layout. */
 function App() {
   const { session, busy, error, notice, open, send } = useAudience();
   const [largeText, setLargeText] = useState(loadTextSize);
@@ -118,6 +141,7 @@ function App() {
     try { localStorage.setItem('napoleon.large-text', String(!largeText)); } catch {}
   }
 
+  /** Enters or leaves fullscreen and reports any browser refusal. */
   async function toggleFullscreen() {
     try {
       setDisplayError('');
@@ -126,14 +150,17 @@ function App() {
     } catch { setDisplayError('This browser could not switch to fullscreen.'); }
   }
 
+  /** Sends a selected choice, or the typed draft when no choice is given. */
   async function submit(choice) {
     const success = await send(choice ? { choiceId: choice.id } : { message: draft });
     if (success && !choice) setDraft('');
   }
+  /** Sends an archive selection and moves focus to the conversation. */
   function jumpToAudience(choice) {
     submit(choice);
     audience.current?.focus({ preventScroll: true });
   }
+  /** Stops narration and starts a new audience. */
   async function restart() {
     voice.stop();
     if (await open({ resume: false })) {

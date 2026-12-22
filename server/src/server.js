@@ -1,3 +1,5 @@
+/** @file Starts the server on this computer only. Reads PORT, CLIENT_ORIGIN and SCRIPT_FILE. */
+
 const path = require('node:path');
 const { createApp } = require('./app');
 

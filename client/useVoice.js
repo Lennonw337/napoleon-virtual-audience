@@ -1,8 +1,16 @@
+/** @file React hook for optional narration of Napoleon's replies. */
+
 const { useEffect, useRef, useState } = React;
 
-// Napoleon's replies play from the rendered voice files the server attaches to
-// each turn (turn.audio). Replies without a rendered file fall back to an
-// English voice installed on this device. The transcript is always visible.
+/**
+ * Napoleon's replies play from the rendered voice files the server attaches to
+ * each turn (turn.audio). Replies without a rendered file fall back to an
+ * English voice installed on this device. The transcript is always visible.
+ *
+ * @param {object} [turn] Latest turn in the transcript.
+ * @returns {{available: boolean, enabled: boolean, toggle: Function,
+ *   stop: Function, voiceError: string}}
+ */
 export function useVoice(turn) {
   const synth = window.speechSynthesis;
   const [voices, setVoices] = useState([]);
@@ -23,6 +31,7 @@ export function useVoice(turn) {
     };
   }, [synth]);
 
+  /** Stops any recording or system speech. */
   function stop() {
     if (player.current) {
       player.current.onended = player.current.onerror = null;
@@ -35,6 +44,7 @@ export function useVoice(turn) {
     }
   }
 
+  /** Turns narration off and tells the user why. */
   function fail() {
     active.current = null;
     player.current = null;
@@ -42,6 +52,7 @@ export function useVoice(turn) {
     setVoiceError('Voice playback stopped. You can read the full transcript below.');
   }
 
+  /** Reads a reply using an English voice installed on the device. */
   function speakWithSystemVoice(reply) {
     if (!voices.length) return;
     const utterance = new SpeechSynthesisUtterance(reply.text);
@@ -56,6 +67,7 @@ export function useVoice(turn) {
     catch { utterance.onerror(); }
   }
 
+  /** Plays a reply once, preferring its recording over the system voice. */
   function speak(reply) {
     if (!reply || lastSpoken.current === reply) return;
     stop();
@@ -73,6 +85,7 @@ export function useVoice(turn) {
     if (enabled) speak(turn);
   }, [enabled, turn, voices]);
 
+  /** Turns narration on or off; turning it on reads the latest reply. */
   function toggle() {
     if (enabled) {
       stop();
