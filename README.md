@@ -57,7 +57,7 @@ Refresh the current tab to resume an audience. Sessions expire after 30 minutes 
 
 The React client sends a choice ID or a typed message. Express validates the request, applies it to that session and returns the next scripted reply and updated state. Topic and timeline shortcuts use the same server-side rules as follow-ups and typed questions. The server records score changes, rank changes and chapter unlocks with the transcript. The code uses no runtime language model or outside AI service.
 
-`npm test` runs 38 tests, including the group's dialogue fixtures, checks of all 180 authored choices at different respect levels, and HTTP route tests using a real Express application with an in-process connection. The original group prototype can still be run by pointing `SCRIPT_FILE` to `server/src/data/napoleon.json` from the project root. See [COURSEWORK.md](COURSEWORK.md) for the brief checklist and video plan.
+`npm test` runs 38 tests, including the group's dialogue fixtures, checks of all 180 authored choices at different respect levels, and HTTP route tests using a real Express application with an in-process connection. The original group prototype can still be run by pointing `SCRIPT_FILE` to `server/src/data/napoleon.json` from the project root.
 
 ## Team
 
