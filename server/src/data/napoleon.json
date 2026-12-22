@@ -1,0 +1,42 @@
+{
+  "start": "welcome",
+  "fallback": "Pardon? Even my marshals speak more clearly. Choose a path below, or ask who I am.",
+  "intents": [
+    { "keywords": ["hello", "hi", "bonjour"], "reply": "Bonjour, citizen. Speak, my time is precious." },
+    { "keywords": ["who are you", "your name"], "reply": "I am Napoleon Bonaparte, born in Corsica in 1769, Emperor of the French." },
+    { "keywords": ["fact", "tall", "height", "short"], "reply": "I was about 1.68 m, ordinary for my day. Blame British cartoonists for the rest." }
+  ],
+  "nodes": {
+    "welcome": {
+      "reply": "I am Napoleon. Shall we discuss my rise, or march on Russia in 1812?",
+      "choices": [
+        { "id": "rise", "label": "Tell me of your rise", "keywords": ["rise", "youth"], "next": "rise" },
+        { "id": "russia", "label": "March on Russia", "keywords": ["russia", "moscow", "march"], "next": "russia" }
+      ]
+    },
+    "rise": {
+      "reply": "An artillery officer at 16, a general at 24, Emperor at 35. What do you credit?",
+      "choices": [
+        { "id": "talent", "label": "Your talent", "keywords": ["talent", "genius", "skill"], "next": "russia", "respect": 1 },
+        { "id": "luck", "label": "Mostly luck", "keywords": ["luck", "lucky"], "next": "russia", "respect": -1 }
+      ]
+    },
+    "russia": {
+      "reply": "It is September 1812. Moscow burns and the Tsar will not negotiate. Counsel me.",
+      "choices": [
+        { "id": "retreat", "label": "Withdraw now", "keywords": ["retreat", "withdraw", "leave"], "next": "verdict", "respect": 1 },
+        { "id": "wait", "label": "Wait for the Tsar", "keywords": ["wait", "stay"], "next": "verdict", "respect": -1 }
+      ]
+    },
+    "verdict": {
+      "reply": "History records that I waited until October, and winter destroyed my Grande Armée.",
+      "variants": {
+        "high": "You counsel wisely. Had I listened, perhaps there would have been no Elba.",
+        "low": "You would have led me to ruin, as I led myself. I waited, and winter took my army."
+      },
+      "choices": [
+        { "id": "again", "label": "Start again", "keywords": ["again", "restart"], "next": "welcome", "reset": true }
+      ]
+    }
+  }
+}

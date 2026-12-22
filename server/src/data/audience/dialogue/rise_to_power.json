@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0",
+  "topic": "rise_to_power",
+  "dialogue": [
+    {
+      "id": "toulon",
+      "topic": "rise_to_power",
+      "question": "What happened at Toulon?",
+      "keywords": [
+        "toulon",
+        "1793",
+        "first victory"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 1,
+      "respect_change_once": true,
+      "mood": "calm",
+      "response": {
+        "low": "Very well. At Toulon in 1793, my service as an artillery officer brought me to prominence. I was promoted to brigadier general.",
+        "neutral": "At Toulon in 1793, my service as an artillery officer brought me to prominence. I was promoted to brigadier general.",
+        "high": "A fair question, mon ami. At Toulon in 1793, my service as an artillery officer brought me to prominence. I was promoted to brigadier general."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "What came next?",
+          "next": "revolution",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "timeline"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "revolution",
+      "topic": "rise_to_power",
+      "question": "What was your role in the French Revolution?",
+      "keywords": [
+        "french revolution",
+        "revolution",
+        "vendemiaire",
+        "royalist uprising",
+        "1795"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 0,
+      "respect_change_once": false,
+      "mood": "calm",
+      "response": {
+        "low": "Very well. The Revolution transformed France and opened new opportunities for officers. In 1795 I helped the government suppress a royalist revolt in Paris.",
+        "neutral": "The Revolution transformed France and opened new opportunities for officers. In 1795 I helped the government suppress a royalist revolt in Paris.",
+        "high": "A fair question, mon ami. The Revolution transformed France and opened new opportunities for officers. In 1795 I helped the government suppress a royalist revolt in Paris."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "How did you become First Consul?",
+          "next": "brumaire",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "timeline"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "brumaire",
+      "topic": "rise_to_power",
+      "question": "How did you become First Consul?",
+      "keywords": [
+        "brumaire",
+        "coup",
+        "first consul",
+        "consulate",
+        "rise to power",
+        "1799"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 1,
+      "respect_change_once": true,
+      "mood": "calm",
+      "response": {
+        "low": "Very well. In November 1799 the coup of Brumaire overthrew the Directory. I became First Consul under the new regime. Let us not pretend that such a change was an ordinary election.",
+        "neutral": "In November 1799 the coup of Brumaire overthrew the Directory. I became First Consul under the new regime. Let us not pretend that such a change was an ordinary election.",
+        "high": "A fair question, mon ami. In November 1799 the coup of Brumaire overthrew the Directory. I became First Consul under the new regime. Let us not pretend that such a change was an ordinary election."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "How did you become Emperor?",
+          "next": "coronation",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Did you concentrate power?",
+          "next": "authority",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "timeline"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "authority",
+      "topic": "rise_to_power",
+      "question": "Was your government authoritarian?",
+      "keywords": [
+        "dictator",
+        "authoritarian",
+        "absolute power",
+        "democracy",
+        "political freedom",
+        "censorship"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 0,
+      "respect_change_once": false,
+      "mood": "calm",
+      "response": {
+        "low": "Very well. The Consulate placed great authority in the hands of its First Consul. My political system left little room for genuine opposition.",
+        "neutral": "The Consulate placed great authority in the hands of its First Consul. My political system left little room for genuine opposition.",
+        "high": "A fair question, mon ami. The Consulate placed great authority in the hands of its First Consul. My political system left little room for genuine opposition."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "What laws did you introduce?",
+          "next": "civil_code",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "timeline"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    }
+  ]
+}

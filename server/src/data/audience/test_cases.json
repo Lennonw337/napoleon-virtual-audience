@@ -1,0 +1,233 @@
+{
+  "note": "Expected results for the future conversation engine. Each case uses a fresh state except for the supplied seen_dialogue list.",
+  "typed_tests": [
+    {
+      "input": "Hello, Your Majesty!",
+      "starting_respect": 0,
+      "seen_dialogue": [],
+      "expected_matched_node": "greeting",
+      "expected_respect": 1,
+      "expected_locked": false,
+      "expected_display_node": "greeting",
+      "expected_ending": null
+    },
+    {
+      "input": "WHERE WERE YOU BORN?",
+      "starting_respect": 0,
+      "seen_dialogue": [],
+      "expected_matched_node": "birth",
+      "expected_respect": 0,
+      "expected_locked": false,
+      "expected_display_node": "birth",
+      "expected_ending": null
+    },
+    {
+      "input": "What was the Napoleonic Code?",
+      "starting_respect": 0,
+      "seen_dialogue": [],
+      "expected_matched_node": "civil_code",
+      "expected_respect": 1,
+      "expected_locked": false,
+      "expected_display_node": "civil_code",
+      "expected_ending": null
+    },
+    {
+      "input": "Who was Joséphine?",
+      "starting_respect": 2,
+      "seen_dialogue": [],
+      "expected_matched_node": "josephine",
+      "expected_respect": 2,
+      "expected_locked": true,
+      "expected_display_node": "josephine",
+      "expected_ending": null
+    },
+    {
+      "input": "Who was Joséphine?",
+      "starting_respect": 3,
+      "seen_dialogue": [],
+      "expected_matched_node": "josephine",
+      "expected_respect": 3,
+      "expected_locked": false,
+      "expected_display_node": "josephine",
+      "expected_ending": null
+    },
+    {
+      "input": "What do you remember about Joséphine?",
+      "starting_respect": 4,
+      "seen_dialogue": [],
+      "expected_matched_node": "josephine_memory",
+      "expected_respect": 4,
+      "expected_locked": true,
+      "expected_display_node": "josephine_memory",
+      "expected_ending": null
+    },
+    {
+      "input": "What do you remember about Joséphine?",
+      "starting_respect": 4,
+      "seen_dialogue": [
+        "josephine"
+      ],
+      "expected_matched_node": "josephine_memory",
+      "expected_respect": 4,
+      "expected_locked": false,
+      "expected_display_node": "josephine_memory",
+      "expected_ending": null
+    },
+    {
+      "input": "Tell me your regrets.",
+      "starting_respect": 3,
+      "seen_dialogue": [],
+      "expected_matched_node": "reflections",
+      "expected_respect": 3,
+      "expected_locked": true,
+      "expected_display_node": "reflections",
+      "expected_ending": null
+    },
+    {
+      "input": "Tell me your regrets.",
+      "starting_respect": 4,
+      "seen_dialogue": [],
+      "expected_matched_node": "reflections",
+      "expected_respect": 4,
+      "expected_locked": false,
+      "expected_display_node": "reflections",
+      "expected_ending": "best"
+    },
+    {
+      "input": "YOU WON WATERLOO!",
+      "starting_respect": 0,
+      "seen_dialogue": [],
+      "expected_matched_node": "correct_waterloo",
+      "expected_respect": 0,
+      "expected_locked": false,
+      "expected_display_node": "correct_waterloo",
+      "expected_ending": null
+    },
+    {
+      "input": "Wellington was better",
+      "starting_respect": 0,
+      "seen_dialogue": [],
+      "expected_matched_node": "praise_wellington",
+      "expected_respect": -1,
+      "expected_locked": false,
+      "expected_display_node": "praise_wellington",
+      "expected_ending": null
+    },
+    {
+      "input": "You are short",
+      "starting_respect": -4,
+      "seen_dialogue": [],
+      "expected_matched_node": "height_insult",
+      "expected_respect": -5,
+      "expected_locked": false,
+      "expected_display_node": "bad_ending",
+      "expected_ending": "bad"
+    },
+    {
+      "input": "What is Wi-Fi?",
+      "starting_respect": 0,
+      "seen_dialogue": [],
+      "expected_matched_node": "modern",
+      "expected_respect": 0,
+      "expected_locked": false,
+      "expected_display_node": "modern",
+      "expected_ending": null
+    },
+    {
+      "input": "What was your favourite pudding?",
+      "starting_respect": 0,
+      "seen_dialogue": [],
+      "expected_matched_node": "unknown",
+      "expected_respect": 0,
+      "expected_locked": false,
+      "expected_display_node": "unknown",
+      "expected_ending": null
+    },
+    {
+      "input": "What about women’s rights?",
+      "starting_respect": 0,
+      "seen_dialogue": [],
+      "expected_matched_node": "women_rights",
+      "expected_respect": 0,
+      "expected_locked": false,
+      "expected_display_node": "women_rights",
+      "expected_ending": null
+    },
+    {
+      "input": "Why did you restore slavery?",
+      "starting_respect": 0,
+      "seen_dialogue": [],
+      "expected_matched_node": "slavery",
+      "expected_respect": 0,
+      "expected_locked": false,
+      "expected_display_node": "slavery",
+      "expected_ending": null
+    },
+    {
+      "input": "What happened at Austerlitz?",
+      "starting_respect": 5,
+      "seen_dialogue": [],
+      "expected_matched_node": "austerlitz",
+      "expected_respect": 5,
+      "expected_locked": false,
+      "expected_display_node": "austerlitz",
+      "expected_ending": null
+    },
+    {
+      "input": "Why did you invade Russia?",
+      "starting_respect": 0,
+      "seen_dialogue": [],
+      "expected_matched_node": "russia",
+      "expected_respect": 1,
+      "expected_locked": false,
+      "expected_display_node": "russia",
+      "expected_ending": null
+    },
+    {
+      "input": "When did you die?",
+      "starting_respect": 0,
+      "seen_dialogue": [],
+      "expected_matched_node": "death",
+      "expected_respect": 0,
+      "expected_locked": false,
+      "expected_display_node": "death",
+      "expected_ending": null
+    },
+    {
+      "input": "  ",
+      "starting_respect": 0,
+      "seen_dialogue": [],
+      "expected_matched_node": "lazy",
+      "expected_respect": 0,
+      "expected_locked": false,
+      "expected_display_node": "lazy",
+      "expected_ending": null
+    }
+  ],
+  "choice_tests": [
+    {
+      "current_dialogue": "quiz_crown",
+      "starting_respect": 0,
+      "choice_index": 0,
+      "expected_respect": 2,
+      "expected_node": "quiz_correct"
+    },
+    {
+      "current_dialogue": "quiz_crown",
+      "starting_respect": 0,
+      "choice_index": 1,
+      "expected_respect": 0,
+      "expected_node": "quiz_wrong"
+    },
+    {
+      "current_dialogue": "quiz_crown",
+      "starting_respect": 2,
+      "rewarded_events": [
+        "choice:quiz_crown:0"
+      ],
+      "choice_index": 0,
+      "expected_respect": 2,
+      "expected_node": "quiz_correct"
+    }
+  ]
+}

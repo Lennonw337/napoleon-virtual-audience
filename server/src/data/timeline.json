@@ -1,0 +1,12 @@
+[
+  { "year": "1769", "title": "Ajaccio, Corsica", "node": "birth", "note": "Napoleon was born on 15 August 1769." },
+  { "year": "1793", "title": "Siege of Toulon", "node": "toulon", "note": "His use of artillery helped take the port and earned him promotion." },
+  { "year": "1799", "title": "The coup of 18 Brumaire", "node": "brumaire", "note": "The coup brought down the Directory and paved the way for the Consulate." },
+  { "year": "1804", "title": "The Civil Code", "node": "civil_code", "note": "A common civil law framework reshaped property and inheritance." },
+  { "year": "1804", "title": "Emperor of the French", "node": "coronation", "note": "Napoleon was crowned at Notre-Dame on 2 December." },
+  { "year": "1805", "title": "Battle of Austerlitz", "node": "austerlitz", "note": "Napoleon defeated the combined Austrian and Russian armies." },
+  { "year": "1812", "title": "The Russian campaign", "node": "russia", "note": "The invasion ended in a costly retreat from Moscow." },
+  { "year": "1814", "title": "First exile on Elba", "node": "elba", "note": "Following his abdication, Napoleon was sent to the island of Elba." },
+  { "year": "1815", "title": "Defeat at Waterloo", "node": "waterloo", "note": "Defeat ended Napoleon’s return to power during the Hundred Days." },
+  { "year": "1815", "title": "Exile on Saint Helena", "node": "st_helena", "note": "Napoleon spent his final years in exile in the South Atlantic." }
+]

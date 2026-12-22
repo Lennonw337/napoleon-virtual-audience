@@ -1,0 +1,231 @@
+{
+  "schema_version": "1.0",
+  "topic": "myths",
+  "dialogue": [
+    {
+      "id": "height",
+      "topic": "myths",
+      "question": "Were you really short?",
+      "keywords": [
+        "height",
+        "how tall",
+        "were you short",
+        "was napoleon short",
+        "short stature"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 0,
+      "respect_change_once": false,
+      "mood": "calm",
+      "response": {
+        "low": "Very well. The French measure of my height was not the same as the English one. By the standards of my time, my stature was ordinary. Do not trust every caricature.",
+        "neutral": "The French measure of my height was not the same as the English one. By the standards of my time, my stature was ordinary. Do not trust every caricature.",
+        "high": "A fair question, mon ami. The French measure of my height was not the same as the English one. By the standards of my time, my stature was ordinary. Do not trust every caricature."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "Were you called the Little Corporal?",
+          "next": "nickname",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Mock his height",
+          "next": "height_insult",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "height"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "nickname",
+      "topic": "myths",
+      "question": "Why were you called the Little Corporal?",
+      "keywords": [
+        "little corporal",
+        "le petit caporal",
+        "nickname"
+      ],
+      "priority": 25,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 0,
+      "respect_change_once": false,
+      "mood": "calm",
+      "response": {
+        "low": "Very well. My soldiers called me the Little Corporal. It was an affectionate nickname, not reliable evidence about my stature.",
+        "neutral": "My soldiers called me the Little Corporal. It was an affectionate nickname, not reliable evidence about my stature.",
+        "high": "A fair question, mon ami. My soldiers called me the Little Corporal. It was an affectionate nickname, not reliable evidence about my stature."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "How tall were you?",
+          "next": "height",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "height"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "height_insult",
+      "topic": "myths",
+      "question": "You are a tiny little man!",
+      "keywords": [
+        "you are short",
+        "you re short",
+        "you are tiny",
+        "you are a dwarf",
+        "tiny little man",
+        "shorty",
+        "short loser",
+        "you are so short",
+        "you re so short"
+      ],
+      "priority": 50,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": -2,
+      "respect_change_once": false,
+      "mood": "angry",
+      "response": {
+        "low": "Very well. Mon Dieu! My height was ordinary for my age. Have you no better question than an English caricature?",
+        "neutral": "Mon Dieu! My height was ordinary for my age. Have you no better question than an English caricature?",
+        "high": "A fair question, mon ami. Mon Dieu! My height was ordinary for my age. Have you no better question than an English caricature?"
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "Ask politely about his background",
+          "next": "birth",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "height"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "pose",
+      "topic": "myths",
+      "question": "Why do you put your hand in your waistcoat?",
+      "keywords": [
+        "waistcoat",
+        "hand in coat",
+        "hand in waistcoat",
+        "portrait pose"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 0,
+      "respect_change_once": false,
+      "mood": "proud",
+      "response": {
+        "low": "Very well. A dignified pose, surely? Do not mistake a portrait for a medical examination.",
+        "neutral": "A dignified pose, surely? Do not mistake a portrait for a medical examination.",
+        "high": "A fair question, mon ami. A dignified pose, surely? Do not mistake a portrait for a medical examination."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "Ask about your height",
+          "next": "height",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "impossible",
+      "topic": "myths",
+      "question": "That is impossible!",
+      "keywords": [
+        "impossible",
+        "can t be done"
+      ],
+      "priority": 5,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 0,
+      "respect_change_once": false,
+      "mood": "proud",
+      "response": {
+        "low": "Very well. Impossible? I prefer to examine a difficulty before declaring it beyond reach.",
+        "neutral": "Impossible? I prefer to examine a difficulty before declaring it beyond reach.",
+        "high": "A fair question, mon ami. Impossible? I prefer to examine a difficulty before declaring it beyond reach."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "Ask about a military campaign",
+          "next": "austerlitz",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    }
+  ]
+}

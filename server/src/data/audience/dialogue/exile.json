@@ -1,0 +1,325 @@
+{
+  "schema_version": "1.0",
+  "topic": "exile",
+  "dialogue": [
+    {
+      "id": "elba",
+      "topic": "exile",
+      "question": "Why were you exiled to Elba?",
+      "keywords": [
+        "elba",
+        "first exile",
+        "1814",
+        "abdication"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 0,
+      "respect_change_once": false,
+      "mood": "calm",
+      "response": {
+        "low": "Very well. In 1814 the allies occupied Paris and I abdicated. I was sent to Elba, an island off the Italian coast, from which I returned to France the following year.",
+        "neutral": "In 1814 the allies occupied Paris and I abdicated. I was sent to Elba, an island off the Italian coast, from which I returned to France the following year.",
+        "high": "A fair question, mon ami. In 1814 the allies occupied Paris and I abdicated. I was sent to Elba, an island off the Italian coast, from which I returned to France the following year."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "How did you return?",
+          "next": "hundred_days",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Ask about your final exile",
+          "next": "st_helena",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "places"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "hundred_days",
+      "topic": "exile",
+      "question": "What were the Hundred Days?",
+      "keywords": [
+        "hundred days",
+        "return from elba",
+        "escaped elba"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 0,
+      "respect_change_once": false,
+      "mood": "calm",
+      "response": {
+        "low": "Very well. I returned to France in March 1815 and regained power. The period became known as the Hundred Days, ending with my defeat and second abdication.",
+        "neutral": "I returned to France in March 1815 and regained power. The period became known as the Hundred Days, ending with my defeat and second abdication.",
+        "high": "A fair question, mon ami. I returned to France in March 1815 and regained power. The period became known as the Hundred Days, ending with my defeat and second abdication."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "What happened at Waterloo?",
+          "next": "waterloo",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "places"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "st_helena",
+      "topic": "exile",
+      "question": "What was your final exile like?",
+      "keywords": [
+        "saint helena",
+        "st helena",
+        "final exile",
+        "exile",
+        "longwood"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": 4,
+      "required_dialogue": [],
+      "respect_change": 0,
+      "respect_change_once": false,
+      "mood": "reflective",
+      "response": {
+        "low": "Very well. After my second abdication in 1815, the British sent me to Saint Helena in the South Atlantic. I lived in captivity and dictated recollections of my career.",
+        "neutral": "After my second abdication in 1815, the British sent me to Saint Helena in the South Atlantic. I lived in captivity and dictated recollections of my career.",
+        "high": "A fair question, mon ami. After my second abdication in 1815, the British sent me to Saint Helena in the South Atlantic. I lived in captivity and dictated recollections of my career."
+      },
+      "locked_response": "Saint Helena is a painful subject. Earn four points of respect before we speak of it.",
+      "choices": [
+        {
+          "text": "Speak of your regrets",
+          "next": "reflections",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Discuss the cost of war",
+          "next": "war_cost",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Tell me about your memoirs",
+          "next": "memoirs",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "places"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "war_cost",
+      "topic": "exile",
+      "question": "What was the human cost of your wars?",
+      "keywords": [
+        "cost of war",
+        "human cost",
+        "soldiers suffering",
+        "regret wars"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": 4,
+      "required_dialogue": [
+        "retreat"
+      ],
+      "respect_change": 0,
+      "respect_change_once": false,
+      "mood": "sad",
+      "response": {
+        "low": "Very well. Campaigns are remembered by their victories and defeats, but my soldiers and the civilians of many countries endured hardship and loss. No title can cancel that cost.",
+        "neutral": "Campaigns are remembered by their victories and defeats, but my soldiers and the civilians of many countries endured hardship and loss. No title can cancel that cost.",
+        "high": "A fair question, mon ami. Campaigns are remembered by their victories and defeats, but my soldiers and the civilians of many countries endured hardship and loss. No title can cancel that cost."
+      },
+      "locked_response": "You have yet to earn my confidence. Choose another subject.",
+      "choices": [
+        {
+          "text": "Reflect on your reign",
+          "next": "reflections",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "russia_retreat",
+        "waterloo"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "reflections",
+      "topic": "exile",
+      "question": "Do you have any regrets?",
+      "keywords": [
+        "regrets",
+        "regret",
+        "reflect",
+        "reflection",
+        "true ending",
+        "best ending",
+        "any regrets",
+        "personal regrets"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": 4,
+      "required_dialogue": [],
+      "respect_change": 0,
+      "respect_change_once": false,
+      "mood": "reflective",
+      "response": {
+        "low": "Very well. On Saint Helena, my empire is a memory. France gained institutions which may endure; Europe also endured wars and suffering. Remember the whole account, not merely the victories.",
+        "neutral": "On Saint Helena, my empire is a memory. France gained institutions which may endure; Europe also endured wars and suffering. Remember the whole account, not merely the victories.",
+        "high": "A fair question, mon ami. On Saint Helena, my empire is a memory. France gained institutions which may endure; Europe also endured wars and suffering. Remember the whole account, not merely the victories."
+      },
+      "locked_response": "You are not yet my confidant. Earn four points of respect and then ask me of my regrets.",
+      "choices": [],
+      "source_ids": [
+        "places",
+        "code",
+        "waterloo"
+      ],
+      "ending": "best",
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "death",
+      "topic": "exile",
+      "question": "When did Napoleon die?",
+      "keywords": [
+        "death",
+        "died",
+        "when did you die",
+        "when did napoleon die",
+        "1821",
+        "how old were you when you died"
+      ],
+      "priority": 25,
+      "kind": "historical_note",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 0,
+      "respect_change_once": false,
+      "mood": "calm",
+      "response": {
+        "low": "Historical note: Napoleon died on Saint Helena on 5 May 1821, aged 51.",
+        "neutral": "Historical note: Napoleon died on Saint Helena on 5 May 1821, aged 51.",
+        "high": "Historical note: Napoleon died on Saint Helena on 5 May 1821, aged 51."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "places"
+      ],
+      "ending": null,
+      "speaker": "narrator",
+      "historical_quote": false
+    },
+    {
+      "id": "memoirs",
+      "topic": "exile",
+      "question": "What did you do on Saint Helena?",
+      "keywords": [
+        "memoirs",
+        "memorial of saint helena",
+        "dictate memoirs"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": 4,
+      "required_dialogue": [
+        "st_helena"
+      ],
+      "respect_change": 0,
+      "respect_change_once": false,
+      "mood": "reflective",
+      "response": {
+        "low": "Very well. In exile I dictated accounts of my career to those around me. No memoir, including mine, should be read as the only account of a life.",
+        "neutral": "In exile I dictated accounts of my career to those around me. No memoir, including mine, should be read as the only account of a life.",
+        "high": "A fair question, mon ami. In exile I dictated accounts of my career to those around me. No memoir, including mine, should be read as the only account of a life."
+      },
+      "locked_response": "You have yet to earn my confidence. Choose another subject.",
+      "choices": [
+        {
+          "text": "Hear your final reflection",
+          "next": "reflections",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "places"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    }
+  ]
+}

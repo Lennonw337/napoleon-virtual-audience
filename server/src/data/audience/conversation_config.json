@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "character": "Napoleon Bonaparte",
+  "setting": "Fictional audience during exile on Saint Helena, after Waterloo and before his death in 1821. The death node is explicitly spoken by a narrator.",
+  "dialogue_files": [
+    "dialogue/introduction.json",
+    "dialogue/childhood.json",
+    "dialogue/rise_to_power.json",
+    "dialogue/emperor.json",
+    "dialogue/military.json",
+    "dialogue/reforms.json",
+    "dialogue/josephine.json",
+    "dialogue/russia.json",
+    "dialogue/waterloo.json",
+    "dialogue/exile.json",
+    "dialogue/myths.json",
+    "dialogue/fallback.json",
+    "dialogue/quiz.json"
+  ],
+  "references_file": "references.json",
+  "initial_state": {
+    "respect": 0,
+    "current_dialogue": "start",
+    "seen_dialogue": [],
+    "rewarded_events": [],
+    "ended": false
+  },
+  "respect": {
+    "minimum": -5,
+    "maximum": 5,
+    "initial": 0,
+    "bands": [
+      {
+        "min": -5,
+        "max": -5,
+        "rank": "Private",
+        "tone": "low"
+      },
+      {
+        "min": -4,
+        "max": -3,
+        "rank": "Private",
+        "tone": "low"
+      },
+      {
+        "min": -2,
+        "max": -1,
+        "rank": "Corporal",
+        "tone": "neutral"
+      },
+      {
+        "min": 0,
+        "max": 2,
+        "rank": "Captain",
+        "tone": "neutral"
+      },
+      {
+        "min": 3,
+        "max": 3,
+        "rank": "General",
+        "tone": "high"
+      },
+      {
+        "min": 4,
+        "max": 5,
+        "rank": "Marshal of France",
+        "tone": "high"
+      }
+    ]
+  },
+  "routing": {
+    "start": "start",
+    "fallback": "unknown",
+    "modern_fallback": "modern",
+    "empty_fallback": "lazy",
+    "bad_ending": "bad_ending",
+    "best_ending": "reflections",
+    "normalisation": "Unicode NFKD; strip combining marks; lowercase; replace non-alphanumeric characters with spaces; collapse whitespace.",
+    "matching": "Match complete tokens or contiguous phrases, not substrings. Rank by priority descending, then longest matching phrase in words, then longest matching phrase in characters, then node ID alphabetically. Choose one node only.",
+    "locked": "Check minimum_respect and every required_dialogue against current state before granting entry or applying any effects. Return locked_response without changing current_dialogue or respect; do not silently select lower-priority matches.",
+    "choices": "Use current node choice index or next target. Apply a valid choice delta only if the target is unlocked; then apply target node delta. Never process choice text as a typed question.",
+    "respect_awards": "Positive node and choice rewards with respect_change_once=true count once per session (keys node:<id> and choice:<source_id>:<index>). Negative effects repeat. Clamp after all effects. A question about women or slavery changes mood, not respect.",
+    "endings": "If respect reaches -5, immediately replace response with bad_ending and set ended=true. Otherwise set ending from node when non-null. Further input requires reset.",
+    "tone": "Choose response.low for respect <= -3, response.high for >= 3, else response.neutral, after effects. Set mood from node (override to angry at bad ending).",
+    "seen": "Add successfully entered nodes to seen_dialogue; locked attempts never count.",
+    "quiz": "Quiz uses buttons; optionally treat exact normalised answer text as a choice while at quiz_crown. Correct answer gives +2 only once.",
+    "typing": "Show Napoleon is consulting his maps… as optional interface feedback."
+  }
+}

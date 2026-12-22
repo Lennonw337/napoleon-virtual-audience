@@ -1,0 +1,662 @@
+{
+  "schema_version": "1.0",
+  "topic": "military",
+  "dialogue": [
+    {
+      "id": "italy",
+      "topic": "military",
+      "question": "Tell me about your Italian campaign.",
+      "keywords": [
+        "italy",
+        "italian campaign",
+        "lodi",
+        "arcole",
+        "rivoli",
+        "1796"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 1,
+      "respect_change_once": true,
+      "mood": "calm",
+      "response": {
+        "low": "Very well. My command of the Army of Italy in 1796 began a series of victories that established my reputation in Europe.",
+        "neutral": "My command of the Army of Italy in 1796 began a series of victories that established my reputation in Europe.",
+        "high": "A fair question, mon ami. My command of the Army of Italy in 1796 began a series of victories that established my reputation in Europe."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "What happened in Egypt?",
+          "next": "egypt",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "What happened at Marengo?",
+          "next": "marengo",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "timeline"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "egypt",
+      "topic": "military",
+      "question": "Why did you go to Egypt?",
+      "keywords": [
+        "egypt",
+        "pyramids",
+        "1798",
+        "egyptian campaign"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 1,
+      "respect_change_once": true,
+      "mood": "calm",
+      "response": {
+        "low": "Very well. The expedition to Egypt began in 1798. It challenged British interests and took scholars as well as soldiers to Egypt. The campaign had achievements and serious reverses.",
+        "neutral": "The expedition to Egypt began in 1798. It challenged British interests and took scholars as well as soldiers to Egypt. The campaign had achievements and serious reverses.",
+        "high": "A fair question, mon ami. The expedition to Egypt began in 1798. It challenged British interests and took scholars as well as soldiers to Egypt. The campaign had achievements and serious reverses."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "Tell me about the scholars",
+          "next": "rosetta",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "What happened at the Nile?",
+          "next": "nile",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "timeline"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "rosetta",
+      "topic": "military",
+      "question": "What was the Rosetta Stone?",
+      "keywords": [
+        "rosetta stone",
+        "rosetta",
+        "scholars",
+        "science in egypt"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 1,
+      "respect_change_once": true,
+      "mood": "calm",
+      "response": {
+        "low": "Very well. A stone bearing inscriptions in three scripts was discovered by French soldiers in Egypt in 1799. The expedition encouraged the study of Egyptian antiquities.",
+        "neutral": "A stone bearing inscriptions in three scripts was discovered by French soldiers in Egypt in 1799. The expedition encouraged the study of Egyptian antiquities.",
+        "high": "A fair question, mon ami. A stone bearing inscriptions in three scripts was discovered by French soldiers in Egypt in 1799. The expedition encouraged the study of Egyptian antiquities."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "Ask about naval setbacks",
+          "next": "nile",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "rosetta"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "nile",
+      "topic": "military",
+      "question": "What happened at the Battle of the Nile?",
+      "keywords": [
+        "battle of the nile",
+        "nile",
+        "aboukir",
+        "nelson"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 1,
+      "respect_change_once": true,
+      "mood": "irritated",
+      "response": {
+        "low": "Very well. Admiral Nelson defeated the French fleet in Egypt in 1798. My expedition could not command the sea merely because it had achieved successes on land.",
+        "neutral": "Admiral Nelson defeated the French fleet in Egypt in 1798. My expedition could not command the sea merely because it had achieved successes on land.",
+        "high": "A fair question, mon ami. Admiral Nelson defeated the French fleet in Egypt in 1798. My expedition could not command the sea merely because it had achieved successes on land."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "What about Trafalgar?",
+          "next": "trafalgar",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "timeline"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "marengo",
+      "topic": "military",
+      "question": "What happened at Marengo?",
+      "keywords": [
+        "marengo",
+        "1800 battle"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 1,
+      "respect_change_once": true,
+      "mood": "calm",
+      "response": {
+        "low": "Very well. Marengo, in 1800, ended in a French victory against Austria and reinforced the position of the new First Consul.",
+        "neutral": "Marengo, in 1800, ended in a French victory against Austria and reinforced the position of the new First Consul.",
+        "high": "A fair question, mon ami. Marengo, in 1800, ended in a French victory against Austria and reinforced the position of the new First Consul."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "Ask about Austerlitz",
+          "next": "austerlitz",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "places"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "austerlitz",
+      "topic": "military",
+      "question": "What was your greatest victory?",
+      "keywords": [
+        "austerlitz",
+        "three emperors",
+        "greatest victory",
+        "military victory",
+        "battle",
+        "army",
+        "campaign",
+        "war",
+        "strategy",
+        "military campaigns"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 1,
+      "respect_change_once": true,
+      "mood": "calm",
+      "response": {
+        "low": "Very well. At Austerlitz on 2 December 1805, my army defeated the Austrian and Russian forces. It was a decisive victory for the empire.",
+        "neutral": "At Austerlitz on 2 December 1805, my army defeated the Austrian and Russian forces. It was a decisive victory for the empire.",
+        "high": "A fair question, mon ami. At Austerlitz on 2 December 1805, my army defeated the Austrian and Russian forces. It was a decisive victory for the empire."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "Was every campaign successful?",
+          "next": "trafalgar",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Ask about the Russian campaign",
+          "next": "russia",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Ask about Prussia",
+          "next": "jena",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "What did your victories teach you?",
+          "next": "leadership_reflection",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "timeline"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "trafalgar",
+      "topic": "military",
+      "question": "What happened at Trafalgar?",
+      "keywords": [
+        "trafalgar",
+        "1805 naval battle"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 1,
+      "respect_change_once": true,
+      "mood": "irritated",
+      "response": {
+        "low": "Very well. … Bah. In 1805 the British fleet defeated the combined French and Spanish fleet at Trafalgar. Our naval ambitions suffered a severe blow.",
+        "neutral": "… Bah. In 1805 the British fleet defeated the combined French and Spanish fleet at Trafalgar. Our naval ambitions suffered a severe blow.",
+        "high": "A fair question, mon ami. … Bah. In 1805 the British fleet defeated the combined French and Spanish fleet at Trafalgar. Our naval ambitions suffered a severe blow."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "Ask about British trade",
+          "next": "continental",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "timeline"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "jena",
+      "topic": "military",
+      "question": "What happened at Jena?",
+      "keywords": [
+        "jena",
+        "prussia",
+        "auerstedt"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 1,
+      "respect_change_once": true,
+      "mood": "calm",
+      "response": {
+        "low": "Very well. The campaigns of 1806 brought victory over Prussia at Jena and Auerstedt. French influence across continental Europe expanded.",
+        "neutral": "The campaigns of 1806 brought victory over Prussia at Jena and Auerstedt. French influence across continental Europe expanded.",
+        "high": "A fair question, mon ami. The campaigns of 1806 brought victory over Prussia at Jena and Auerstedt. French influence across continental Europe expanded."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "Ask about Tilsit",
+          "next": "tilsit",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "timeline"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "tilsit",
+      "topic": "military",
+      "question": "What was the Treaty of Tilsit?",
+      "keywords": [
+        "tilsit",
+        "1807",
+        "alexander i"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 1,
+      "respect_change_once": true,
+      "mood": "calm",
+      "response": {
+        "low": "Very well. The agreements at Tilsit in 1807 brought a temporary understanding with Tsar Alexander I. It was not to last.",
+        "neutral": "The agreements at Tilsit in 1807 brought a temporary understanding with Tsar Alexander I. It was not to last.",
+        "high": "A fair question, mon ami. The agreements at Tilsit in 1807 brought a temporary understanding with Tsar Alexander I. It was not to last."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "Why did relations deteriorate?",
+          "next": "russia",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "timeline"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "continental",
+      "topic": "military",
+      "question": "What was the Continental System?",
+      "keywords": [
+        "continental system",
+        "continental blockade",
+        "trade blockade",
+        "british trade"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 1,
+      "respect_change_once": true,
+      "mood": "calm",
+      "response": {
+        "low": "Very well. My Continental System attempted to deny Britain access to European markets. Enforcing it across the continent proved difficult.",
+        "neutral": "My Continental System attempted to deny Britain access to European markets. Enforcing it across the continent proved difficult.",
+        "high": "A fair question, mon ami. My Continental System attempted to deny Britain access to European markets. Enforcing it across the continent proved difficult."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "How did the blockade affect Russia?",
+          "next": "russia",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "russia_start"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "spain",
+      "topic": "military",
+      "question": "Why did the Peninsular War go badly?",
+      "keywords": [
+        "spain",
+        "peninsular war",
+        "portugal",
+        "spanish resistance",
+        "1808"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 1,
+      "respect_change_once": true,
+      "mood": "calm",
+      "response": {
+        "low": "Very well. I placed Joseph on Spain’s throne in 1808. Resistance in the peninsula and British involvement turned it into a prolonged conflict.",
+        "neutral": "I placed Joseph on Spain’s throne in 1808. Resistance in the peninsula and British involvement turned it into a prolonged conflict.",
+        "high": "A fair question, mon ami. I placed Joseph on Spain’s throne in 1808. Resistance in the peninsula and British involvement turned it into a prolonged conflict."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "Ask about later defeats",
+          "next": "leipzig",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "family",
+        "timeline"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "wagram",
+      "topic": "military",
+      "question": "What happened at Wagram?",
+      "keywords": [
+        "wagram",
+        "1809 battle"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 1,
+      "respect_change_once": true,
+      "mood": "calm",
+      "response": {
+        "low": "Very well. In 1809 the French defeated Austria at Wagram. A military victory, however, was not the same thing as permanent peace.",
+        "neutral": "In 1809 the French defeated Austria at Wagram. A military victory, however, was not the same thing as permanent peace.",
+        "high": "A fair question, mon ami. In 1809 the French defeated Austria at Wagram. A military victory, however, was not the same thing as permanent peace."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "Ask about Marie-Louise",
+          "next": "marie_louise",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "places"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "leipzig",
+      "topic": "military",
+      "question": "What happened at Leipzig?",
+      "keywords": [
+        "leipzig",
+        "battle of the nations",
+        "1813"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 1,
+      "respect_change_once": true,
+      "mood": "sad",
+      "response": {
+        "low": "Very well. At Leipzig in 1813 the allied powers defeated my army. The empire was losing its hold on Europe.",
+        "neutral": "At Leipzig in 1813 the allied powers defeated my army. The empire was losing its hold on Europe.",
+        "high": "A fair question, mon ami. At Leipzig in 1813 the allied powers defeated my army. The empire was losing its hold on Europe."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "What happened at Elba?",
+          "next": "elba",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "What did your victories teach you?",
+          "next": "leadership_reflection",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "places"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "leadership_reflection",
+      "topic": "military",
+      "question": "What did your victories teach you?",
+      "keywords": [
+        "leadership lessons",
+        "lessons of victory",
+        "military reflections"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": 4,
+      "required_dialogue": [
+        "austerlitz",
+        "leipzig"
+      ],
+      "respect_change": 0,
+      "respect_change_once": false,
+      "mood": "reflective",
+      "response": {
+        "low": "Very well. A triumph can lead a commander to mistake good fortune for invincibility. Austerlitz and Leipzig belong to the same career.",
+        "neutral": "A triumph can lead a commander to mistake good fortune for invincibility. Austerlitz and Leipzig belong to the same career.",
+        "high": "A fair question, mon ami. A triumph can lead a commander to mistake good fortune for invincibility. Austerlitz and Leipzig belong to the same career."
+      },
+      "locked_response": "You have yet to earn my confidence. Choose another subject.",
+      "choices": [
+        {
+          "text": "Discuss the cost of war",
+          "next": "war_cost",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "timeline",
+        "places"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    }
+  ]
+}

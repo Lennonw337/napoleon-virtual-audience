@@ -1,0 +1,406 @@
+{
+  "schema_version": "1.0",
+  "topic": "reforms",
+  "dialogue": [
+    {
+      "id": "civil_code",
+      "topic": "reforms",
+      "question": "What is the Napoleonic Code?",
+      "keywords": [
+        "civil code",
+        "napoleonic code",
+        "code napoleon",
+        "laws",
+        "law",
+        "reform",
+        "reforms",
+        "legal code",
+        "legacy"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 1,
+      "respect_change_once": true,
+      "mood": "calm",
+      "response": {
+        "low": "Very well. The Civil Code of 1804 brought a common framework to French civil law, including property and inheritance. Its protections were not extended equally to everyone.",
+        "neutral": "The Civil Code of 1804 brought a common framework to French civil law, including property and inheritance. Its protections were not extended equally to everyone.",
+        "high": "A fair question, mon ami. The Civil Code of 1804 brought a common framework to French civil law, including property and inheritance. Its protections were not extended equally to everyone."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "Did women have equal rights?",
+          "next": "women_rights",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "What about slavery?",
+          "next": "slavery",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Tell me about your institutions",
+          "next": "prefects",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "What are you proudest of?",
+          "next": "legacy_reflection",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "institutions",
+        "code"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "women_rights",
+      "topic": "reforms",
+      "question": "How did your Civil Code treat women?",
+      "keywords": [
+        "women rights",
+        "womens rights",
+        "women s rights",
+        "women",
+        "gender equality",
+        "married women",
+        "sexism"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 0,
+      "respect_change_once": false,
+      "mood": "irritated",
+      "response": {
+        "low": "Very well. You ask an uncomfortable question. The Civil Code made married women legally subordinate to their husbands and limited their independence. Its promise of equality had grave limits.",
+        "neutral": "You ask an uncomfortable question. The Civil Code made married women legally subordinate to their husbands and limited their independence. Its promise of equality had grave limits.",
+        "high": "A fair question, mon ami. You ask an uncomfortable question. The Civil Code made married women legally subordinate to their husbands and limited their independence. Its promise of equality had grave limits."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "What about slavery?",
+          "next": "slavery",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Ask about your education reforms",
+          "next": "lycees",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "code"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "slavery",
+      "topic": "reforms",
+      "question": "Why did you restore slavery?",
+      "keywords": [
+        "slavery",
+        "slave trade",
+        "enslavement",
+        "colonies",
+        "1802 slavery"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 0,
+      "respect_change_once": false,
+      "mood": "irritated",
+      "response": {
+        "low": "Very well. In 1802 my government maintained or restored slavery in parts of the French colonial empire, reversing the direction of the 1794 abolition. It denied freedom to enslaved people.",
+        "neutral": "In 1802 my government maintained or restored slavery in parts of the French colonial empire, reversing the direction of the 1794 abolition. It denied freedom to enslaved people.",
+        "high": "A fair question, mon ami. In 1802 my government maintained or restored slavery in parts of the French colonial empire, reversing the direction of the 1794 abolition. It denied freedom to enslaved people."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "Ask about the Civil Code",
+          "next": "civil_code",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Ask about your political system",
+          "next": "authority",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "slavery"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "prefects",
+      "topic": "reforms",
+      "question": "What were prefects?",
+      "keywords": [
+        "prefect",
+        "prefects",
+        "departements",
+        "local administration"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 1,
+      "respect_change_once": true,
+      "mood": "calm",
+      "response": {
+        "low": "Very well. In 1800, prefects were introduced to represent central authority in the departments. The government in Paris acquired a stronger hand in local administration.",
+        "neutral": "In 1800, prefects were introduced to represent central authority in the departments. The government in Paris acquired a stronger hand in local administration.",
+        "high": "A fair question, mon ami. In 1800, prefects were introduced to represent central authority in the departments. The government in Paris acquired a stronger hand in local administration."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "How did you reform finance?",
+          "next": "bank",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "How did you reform education?",
+          "next": "lycees",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "institutions"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "bank",
+      "topic": "reforms",
+      "question": "Why establish the Bank of France?",
+      "keywords": [
+        "bank of france",
+        "bank",
+        "finance",
+        "currency"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 1,
+      "respect_change_once": true,
+      "mood": "calm",
+      "response": {
+        "low": "Very well. The Bank of France was created in 1800 to support financial stability. A government requires dependable institutions as much as grand declarations.",
+        "neutral": "The Bank of France was created in 1800 to support financial stability. A government requires dependable institutions as much as grand declarations.",
+        "high": "A fair question, mon ami. The Bank of France was created in 1800 to support financial stability. A government requires dependable institutions as much as grand declarations."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "What was the Legion of Honour?",
+          "next": "legion",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "institutions"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "legion",
+      "topic": "reforms",
+      "question": "What was the Legion of Honour?",
+      "keywords": [
+        "legion of honour",
+        "legion of honor",
+        "legion",
+        "medals"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 1,
+      "respect_change_once": true,
+      "mood": "calm",
+      "response": {
+        "low": "Very well. The Legion of Honour, founded in 1802, recognised both military and civilian service. The nation required more than inherited titles.",
+        "neutral": "The Legion of Honour, founded in 1802, recognised both military and civilian service. The nation required more than inherited titles.",
+        "high": "A fair question, mon ami. The Legion of Honour, founded in 1802, recognised both military and civilian service. The nation required more than inherited titles."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "Ask about schools",
+          "next": "lycees",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "institutions"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "lycees",
+      "topic": "reforms",
+      "question": "What were the lycées?",
+      "keywords": [
+        "lycee",
+        "lycees",
+        "education reform",
+        "secondary school",
+        "education"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 1,
+      "respect_change_once": true,
+      "mood": "calm",
+      "response": {
+        "low": "Very well. In 1802 my government established the lycées, state secondary schools intended in part to prepare young men for public service and military careers.",
+        "neutral": "In 1802 my government established the lycées, state secondary schools intended in part to prepare young men for public service and military careers.",
+        "high": "A fair question, mon ami. In 1802 my government established the lycées, state secondary schools intended in part to prepare young men for public service and military careers."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "Ask about the Civil Code",
+          "next": "civil_code",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "institutions"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "legacy_reflection",
+      "topic": "reforms",
+      "question": "Which achievement should outlast you?",
+      "keywords": [
+        "proudest achievement",
+        "lasting achievement",
+        "lasting legacy"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": 3,
+      "required_dialogue": [
+        "civil_code"
+      ],
+      "respect_change": 0,
+      "respect_change_once": false,
+      "mood": "reflective",
+      "response": {
+        "low": "Very well. A victory belongs to its day; a useful institution may serve generations. The Civil Code is the achievement to which I would direct your attention.",
+        "neutral": "A victory belongs to its day; a useful institution may serve generations. The Civil Code is the achievement to which I would direct your attention.",
+        "high": "A fair question, mon ami. A victory belongs to its day; a useful institution may serve generations. The Civil Code is the achievement to which I would direct your attention."
+      },
+      "locked_response": "You have yet to earn my confidence. Choose another subject.",
+      "choices": [
+        {
+          "text": "Reflect on your reign",
+          "next": "reflections",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "proud"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    }
+  ]
+}

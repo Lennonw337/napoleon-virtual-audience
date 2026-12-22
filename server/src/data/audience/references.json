@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "note": "References support historical facts; the character dialogue is original educational fiction, not a transcription. Italicise webpage titles if using these entries in a formatted APA bibliography. Where a page does not show a verified date, n.d. is used.",
+  "sources": [
+    {
+      "id": "timeline",
+      "author": "Fondation Napoléon",
+      "date": "n.d.-h",
+      "title": "Timeline: Consulate/1st French Empire",
+      "url": "https://www.napoleon.org/en/young-historians/napodoc/timeline-consulate1st-french-empire/",
+      "apa_reference": "Fondation Napoléon. (n.d.-h). Timeline: Consulate/1st French Empire. https://www.napoleon.org/en/young-historians/napodoc/timeline-consulate1st-french-empire/"
+    },
+    {
+      "id": "places",
+      "author": "Fondation Napoléon",
+      "date": "n.d.-c",
+      "title": "In the footsteps of Napoleon I…",
+      "url": "https://www.napoleon.org/en/young-historians/napodoc/in-the-footsteps-of-napoleon-i/",
+      "apa_reference": "Fondation Napoléon. (n.d.-c). In the footsteps of Napoleon I…. https://www.napoleon.org/en/young-historians/napodoc/in-the-footsteps-of-napoleon-i/"
+    },
+    {
+      "id": "school",
+      "author": "Fondation Napoléon",
+      "date": "n.d.-d",
+      "title": "Museum of Napoleon I – Brienne le Château",
+      "url": "https://www.napoleon.org/en/magazine/places/museum-of-napoleon-i-brienne-le-chateau",
+      "apa_reference": "Fondation Napoléon. (n.d.-d). Museum of Napoleon I – Brienne le Château. https://www.napoleon.org/en/magazine/places/museum-of-napoleon-i-brienne-le-chateau"
+    },
+    {
+      "id": "family",
+      "author": "Fondation Napoléon",
+      "date": "n.d.-b",
+      "title": "Imperial family tree",
+      "url": "https://www.napoleon.org/en/young-historians/napodoc/imperial-family-tree/",
+      "apa_reference": "Fondation Napoléon. (n.d.-b). Imperial family tree. https://www.napoleon.org/en/young-historians/napodoc/imperial-family-tree/"
+    },
+    {
+      "id": "institutions",
+      "author": "Fondation Napoléon",
+      "date": "n.d.-i",
+      "title": "The “masses of granite” – the new Napoleonic institutions",
+      "url": "https://www.napoleon.org/en/young-historians/napodoc/les-masses-de-granit-de-nouvelles-institutions-napoleoniennes/",
+      "apa_reference": "Fondation Napoléon. (n.d.-i). The “masses of granite” – the new Napoleonic institutions. https://www.napoleon.org/en/young-historians/napodoc/les-masses-de-granit-de-nouvelles-institutions-napoleoniennes/"
+    },
+    {
+      "id": "code",
+      "author": "Fondation Napoléon",
+      "date": "n.d.-a",
+      "title": "The French Civil Code or Code Civil, 21 March, 1804: An overview",
+      "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/the-french-civil-code-or-code-civil-21-march-1804-an-overview/",
+      "apa_reference": "Fondation Napoléon. (n.d.-a). The French Civil Code or Code Civil, 21 March, 1804: An overview. https://www.napoleon.org/en/history-of-the-two-empires/articles/the-french-civil-code-or-code-civil-21-march-1804-an-overview/"
+    },
+    {
+      "id": "slavery",
+      "author": "Lentz, T.",
+      "date": "2018, April",
+      "title": "Bullet point #9 – Why did Napoleon bring back slavery?",
+      "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/bullet-point-9-napoleon-bring-back-slavery/",
+      "apa_reference": "Lentz, T.. (2018, April). Bullet point #9 – Why did Napoleon bring back slavery?. Fondation Napoléon. https://www.napoleon.org/en/history-of-the-two-empires/articles/bullet-point-9-napoleon-bring-back-slavery/"
+    },
+    {
+      "id": "proud",
+      "author": "Lentz, T.",
+      "date": "2018, April",
+      "title": "Bullet point #10 – Which, in his own opinion, was Napoleon’s proudest achievement?",
+      "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/bullet-point-10-opinion-napoleons-proudest-achievement/",
+      "apa_reference": "Lentz, T.. (2018, April). Bullet point #10 – Which, in his own opinion, was Napoleon’s proudest achievement?. Fondation Napoléon. https://www.napoleon.org/en/history-of-the-two-empires/articles/bullet-point-10-opinion-napoleons-proudest-achievement/"
+    },
+    {
+      "id": "divorce",
+      "author": "Fondation Napoléon",
+      "date": "n.d.-e",
+      "title": "Napoleon’s divorce: The civil annulment",
+      "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/napoleons-divorce-the-civil-annullment/",
+      "apa_reference": "Fondation Napoléon. (n.d.-e). Napoleon’s divorce: The civil annulment. https://www.napoleon.org/en/history-of-the-two-empires/articles/napoleons-divorce-the-civil-annullment/"
+    },
+    {
+      "id": "russia_start",
+      "author": "Fondation Napoléon",
+      "date": "n.d.-f",
+      "title": "Napoleon’s Russian campaign – 1 – the march to the Niemen",
+      "url": "https://www.napoleon.org/en/history-of-the-two-empires/close-up/a-close-up-on-napoleons-russian-campaign-1-the-march-to-the-niemen/",
+      "apa_reference": "Fondation Napoléon. (n.d.-f). Napoleon’s Russian campaign – 1 – the march to the Niemen. https://www.napoleon.org/en/history-of-the-two-empires/close-up/a-close-up-on-napoleons-russian-campaign-1-the-march-to-the-niemen/"
+    },
+    {
+      "id": "russia_retreat",
+      "author": "Fondation Napoléon",
+      "date": "n.d.-g",
+      "title": "Napoleon’s Russian campaign – 3 – the retreat",
+      "url": "https://www.napoleon.org/en/history-of-the-two-empires/close-up/a-close-up-on-napoleons-russian-campaign-3-the-retreat/",
+      "apa_reference": "Fondation Napoléon. (n.d.-g). Napoleon’s Russian campaign – 3 – the retreat. https://www.napoleon.org/en/history-of-the-two-empires/close-up/a-close-up-on-napoleons-russian-campaign-3-the-retreat/"
+    },
+    {
+      "id": "waterloo",
+      "author": "National Army Museum",
+      "date": "n.d.",
+      "title": "Battle of Waterloo",
+      "url": "https://www.nam.ac.uk/explore/battle-waterloo",
+      "apa_reference": "National Army Museum. (n.d.). Battle of Waterloo. https://www.nam.ac.uk/explore/battle-waterloo"
+    },
+    {
+      "id": "height",
+      "author": "Lentz, T.",
+      "date": "2018, July",
+      "title": "Bullet point #15 – Was Napoleon small?",
+      "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/was-napoleon-small/",
+      "apa_reference": "Lentz, T.. (2018, July). Bullet point #15 – Was Napoleon small?. Fondation Napoléon. https://www.napoleon.org/en/history-of-the-two-empires/articles/was-napoleon-small/"
+    },
+    {
+      "id": "rosetta",
+      "author": "British Museum",
+      "date": "n.d.",
+      "title": "The Rosetta Stone: Everything you need to know",
+      "url": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone",
+      "apa_reference": "British Museum. (n.d.). The Rosetta Stone: Everything you need to know. https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone"
+    }
+  ]
+}

@@ -1,0 +1,345 @@
+{
+  "schema_version": "1.0",
+  "topic": "josephine",
+  "dialogue": [
+    {
+      "id": "josephine",
+      "topic": "josephine",
+      "question": "Who was Joséphine?",
+      "keywords": [
+        "josephine",
+        "first wife",
+        "wife",
+        "love",
+        "marriage",
+        "who was your wife",
+        "who was your first wife"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": 3,
+      "required_dialogue": [],
+      "respect_change": 0,
+      "respect_change_once": false,
+      "mood": "reflective",
+      "response": {
+        "low": "Very well. Joséphine de Beauharnais and I married in 1796. She became Empress in 1804. There is much more to her story than being my wife.",
+        "neutral": "Joséphine de Beauharnais and I married in 1796. She became Empress in 1804. There is much more to her story than being my wife.",
+        "high": "A fair question, mon ami. Joséphine de Beauharnais and I married in 1796. She became Empress in 1804. There is much more to her story than being my wife."
+      },
+      "locked_response": "Joséphine is not a subject for strangers. Earn three points of my respect first.",
+      "choices": [
+        {
+          "text": "Why did you separate?",
+          "next": "divorce",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "What was Malmaison?",
+          "next": "malmaison",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Tell me more personally",
+          "next": "josephine_memory",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Tell me about her public role",
+          "next": "josephine_empress",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "family"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "divorce",
+      "topic": "josephine",
+      "question": "Why did you divorce Joséphine?",
+      "keywords": [
+        "divorce",
+        "annulment",
+        "separation",
+        "no heir"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": 3,
+      "required_dialogue": [],
+      "respect_change": 0,
+      "respect_change_once": false,
+      "mood": "sad",
+      "response": {
+        "low": "Very well. Our marriage was annulled in 1809. We had no child together, and securing a dynastic heir weighed heavily upon the decision.",
+        "neutral": "Our marriage was annulled in 1809. We had no child together, and securing a dynastic heir weighed heavily upon the decision.",
+        "high": "A fair question, mon ami. Our marriage was annulled in 1809. We had no child together, and securing a dynastic heir weighed heavily upon the decision."
+      },
+      "locked_response": "You have yet to earn my confidence. Choose another subject.",
+      "choices": [
+        {
+          "text": "Who did you marry next?",
+          "next": "marie_louise",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Speak of Joséphine again",
+          "next": "josephine_memory",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "divorce",
+        "family"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "malmaison",
+      "topic": "josephine",
+      "question": "What was Malmaison?",
+      "keywords": [
+        "malmaison",
+        "josephine garden",
+        "josephine house"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": 3,
+      "required_dialogue": [],
+      "respect_change": 0,
+      "respect_change_once": false,
+      "mood": "reflective",
+      "response": {
+        "low": "Very well. Malmaison was Joséphine’s residence near Paris. She made it a centre of artistic patronage and cultivated gardens there.",
+        "neutral": "Malmaison was Joséphine’s residence near Paris. She made it a centre of artistic patronage and cultivated gardens there.",
+        "high": "A fair question, mon ami. Malmaison was Joséphine’s residence near Paris. She made it a centre of artistic patronage and cultivated gardens there."
+      },
+      "locked_response": "You have yet to earn my confidence. Choose another subject.",
+      "choices": [
+        {
+          "text": "Tell me about your memories",
+          "next": "josephine_memory",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "family"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "josephine_memory",
+      "topic": "josephine",
+      "question": "What do you remember about Joséphine?",
+      "keywords": [
+        "remember josephine",
+        "josephine memories",
+        "miss josephine",
+        "what do you remember about josephine"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": 4,
+      "required_dialogue": [
+        "josephine"
+      ],
+      "respect_change": 0,
+      "respect_change_once": false,
+      "mood": "sad",
+      "response": {
+        "low": "Very well. Let us leave the court ceremonies aside. Death came for Joséphine in 1814. Her name belongs to a chapter of my life which no crown can restore.",
+        "neutral": "Let us leave the court ceremonies aside. Death came for Joséphine in 1814. Her name belongs to a chapter of my life which no crown can restore.",
+        "high": "A fair question, mon ami. Let us leave the court ceremonies aside. Death came for Joséphine in 1814. Her name belongs to a chapter of my life which no crown can restore."
+      },
+      "locked_response": "You have yet to earn my confidence. Choose another subject.",
+      "choices": [
+        {
+          "text": "Reflect on your life",
+          "next": "reflections",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "family"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "marie_louise",
+      "topic": "josephine",
+      "question": "Who was Marie-Louise?",
+      "keywords": [
+        "marie louise",
+        "second wife",
+        "austrian wife",
+        "habsburg princess"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 0,
+      "respect_change_once": false,
+      "mood": "calm",
+      "response": {
+        "low": "Very well. In 1810 I married Marie-Louise of Austria, daughter of the Austrian emperor. The marriage linked my dynasty to the Habsburg family.",
+        "neutral": "In 1810 I married Marie-Louise of Austria, daughter of the Austrian emperor. The marriage linked my dynasty to the Habsburg family.",
+        "high": "A fair question, mon ami. In 1810 I married Marie-Louise of Austria, daughter of the Austrian emperor. The marriage linked my dynasty to the Habsburg family."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "Did you have a son?",
+          "next": "son",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "family"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "son",
+      "topic": "josephine",
+      "question": "Who was your son?",
+      "keywords": [
+        "son",
+        "heir",
+        "king of rome",
+        "napoleon ii",
+        "napoleon francois"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": -5,
+      "required_dialogue": [],
+      "respect_change": 0,
+      "respect_change_once": false,
+      "mood": "calm",
+      "response": {
+        "low": "Very well. My son with Marie-Louise was born in 1811 and received the title King of Rome. The future I intended for him did not survive the fall of my empire.",
+        "neutral": "My son with Marie-Louise was born in 1811 and received the title King of Rome. The future I intended for him did not survive the fall of my empire.",
+        "high": "A fair question, mon ami. My son with Marie-Louise was born in 1811 and received the title King of Rome. The future I intended for him did not survive the fall of my empire."
+      },
+      "locked_response": null,
+      "choices": [
+        {
+          "text": "Ask about the fall of the empire",
+          "next": "elba",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "family"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    },
+    {
+      "id": "josephine_empress",
+      "topic": "josephine",
+      "question": "What role did Joséphine play as Empress?",
+      "keywords": [
+        "josephine empress",
+        "josephine patronage",
+        "empress josephine"
+      ],
+      "priority": 10,
+      "kind": "dialogue",
+      "minimum_respect": 3,
+      "required_dialogue": [
+        "josephine"
+      ],
+      "respect_change": 0,
+      "respect_change_once": false,
+      "mood": "calm",
+      "response": {
+        "low": "Very well. Joséphine was a patron of artists and influenced the fashion of our imperial court. She had a public role of her own.",
+        "neutral": "Joséphine was a patron of artists and influenced the fashion of our imperial court. She had a public role of her own.",
+        "high": "A fair question, mon ami. Joséphine was a patron of artists and influenced the fashion of our imperial court. She had a public role of her own."
+      },
+      "locked_response": "You have yet to earn my confidence. Choose another subject.",
+      "choices": [
+        {
+          "text": "Ask about Malmaison",
+          "next": "malmaison",
+          "respect_change": 0,
+          "respect_change_once": false
+        },
+        {
+          "text": "Return to the audience menu",
+          "next": "start",
+          "respect_change": 0,
+          "respect_change_once": false
+        }
+      ],
+      "source_ids": [
+        "family"
+      ],
+      "ending": null,
+      "speaker": "Napoleon",
+      "historical_quote": false
+    }
+  ]
+}
