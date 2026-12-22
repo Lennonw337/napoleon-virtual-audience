@@ -1,4 +1,4 @@
-# An Audience with Napoleon
+# An Audience with Napoleon,
 
 A fullscreen-capable conversation with Napoleon at Longwood House, Saint Helena. Type a question, choose a topic or select an event in the archive timeline. The portrait is a modern illustration. Napoleon’s dialogue is drawn from the group’s historical research.
 
